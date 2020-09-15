@@ -24,7 +24,7 @@ Components you need to build a YAUHD:
 | Heat sink for OPi (14x14x10) | 1 | https://aliexpress.ru/item/32619836287.html | ~$0.2 | ~$4 |
 | Thermal tape | 1 | https://aliexpress.ru/item/32607346850.html | ~$0.1 | ~$3 |
 |-|-|-|-|-|
-| total |  |  |  |  |
+| total |  |  | ~$24  |  ~$36.5  |
 |  |  |  |  |  |
 
 
