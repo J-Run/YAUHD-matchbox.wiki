@@ -10,6 +10,7 @@ Components you need to build a YAUHD:
 * microUSB socket
 * USB sockets x2
 * Heat sink for OPi
+* sticky thermal tape
 
 | item | count | link | price | minimal order price |
 |-|-|-|-|-|
