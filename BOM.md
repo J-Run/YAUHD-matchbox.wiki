@@ -11,6 +11,13 @@ Components you need to build a YAUHD:
 * USB sockets x2
 * Heat sink for OPi
 
+| item | count | link | price | minimal order price |
+|-|-|-|-|-|
+| Orange Pi R1 | 1  | https://aliexpress.ru/item/32827494728.html | ~ $14 | ~ $14 |
+| 18650 battery | 4 | https://aliexpress.ru/item/32814189809.html | ~ $8 | ~ $8 |
+|  |  |  |  |  |
+
+
 Build tools:
 * soldering iron and stuff
 * hotglue gun
